@@ -10,9 +10,12 @@
   midugh.zsh = {
     enable = true;
     useLsd = true;
-    completions.talosctl.command = ''
-      source <(talosctl completion zsh)
-    '';
+
+    completions = {
+      "kubectl".command = "source <(kubectl completion zsh)";
+      "docker".command = "source <(docker completion zsh)";
+      "talosctl".command = "source <(talosctl completion zsh)";
+    };
     extraScripts = [
       ''
         function awsctx() { 
