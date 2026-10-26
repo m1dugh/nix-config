@@ -15,6 +15,7 @@
       "kubectl".command = "source <(kubectl completion zsh)";
       "docker".command = "source <(docker completion zsh)";
       "talosctl".command = "source <(talosctl completion zsh)";
+      "gh".command = "source <(gh completion -s zsh)";
     };
     extraScripts = [
       ''

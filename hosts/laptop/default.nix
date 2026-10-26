@@ -299,6 +299,7 @@
       nixfmt
 
       rtk
+      gh
     ])
     ++ (with pkgs-lanzaboote; [
       lzbt
