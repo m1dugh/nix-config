@@ -45,10 +45,13 @@
     ]
     ++ (with pkgs-unstable; [
       terraform
+      terragrunt
       opentofu
+      talosctl
       claude-code
       terraform-mcp-server
       rtk
+      gh
     ]);
 
   midugh.nvim.enable = true;
@@ -84,7 +87,18 @@
             fi
         }
 
-        export http_proxy="http://localhost:3128" https_proxy="http://localhost:3128"
+
+      ''
+      ''
+      export NIX_SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+      export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+      export SSL_CERT_DIR=/etc/ssl/certs
+      export CURL_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+      export GIT_SSL_CAINFO=/etc/ssl/certs/ca-certificates.crt
+      export REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+      export NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
+      export AWS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+      export http_proxy="http://localhost:3128" https_proxy="http://localhost:3128" HTTP_PROXY="http://localhost:3128" HTTPS_PROXY="http://localhost:3128"
       ''
     ];
   };
