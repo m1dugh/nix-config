@@ -42,6 +42,7 @@
       uv
       vault
       yq-go
+      xdg-utils # For browser opening
     ]
     ++ (with pkgs-unstable; [
       terraform
@@ -99,6 +100,7 @@
       export NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
       export AWS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
       export http_proxy="http://localhost:3128" https_proxy="http://localhost:3128" HTTP_PROXY="http://localhost:3128" HTTPS_PROXY="http://localhost:3128"
+      export BROWSER='/mnt/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'
       ''
     ];
   };
