@@ -32,6 +32,7 @@
   midugh.sway = {
     enable = true;
     enableNetworkManager = true;
+    inactivityLockTime = null;
 
     screenshot.package = pkgs-local.screenshot;
   };
