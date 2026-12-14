@@ -44,7 +44,7 @@ gaps:
   scale_with_dpi: true
 
   # Gap between adjacent windows.
-  inner_gap: "5px"
+  inner_gap: "10px"
 
   # Gap between windows and the screen edge.
   outer_gap:
@@ -216,7 +216,10 @@ keybindings:
   # Change tiling direction. This determines where new tiling windows will
   # be inserted.
   - commands: ["toggle-tiling-direction"]
-    bindings: ["alt+v"]
+    bindings: ["alt+e", "alt+v"]
+
+  # sway: `alt+s` stacks windows into tabs and `alt+e` unstacks them. GlazeWM
+  # has no stacking/tabbed layout, so `alt+s` is left unbound on purpose.
 
   # Change focus from tiling windows -> floating -> fullscreen.
   - commands: ["wm-cycle-focus"]
@@ -261,16 +264,6 @@ keybindings:
       - |
         shell-exec wt.exe --focus
     bindings: ["alt+enter"]
-
-  # Focus the next/previous active workspace defined in `workspaces` config.
-  - commands: ["focus --next-active-workspace"]
-    bindings: ["alt+s"]
-  - commands: ["focus --prev-active-workspace"]
-    bindings: ["alt+a"]
-
-  # Focus the workspace that last had focus.
-  - commands: ["focus --recent-workspace"]
-    bindings: ["alt+d"]
 
   # Change focus to a workspace defined in `workspaces` config.
   - commands: ["focus --workspace 1"]
